@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_04_RemoveItemFromCart</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cdc677d8-d6aa-41d7-a9ab-d9bcc86cdfdb</testCaseGuid>
+</TestCaseEntity>

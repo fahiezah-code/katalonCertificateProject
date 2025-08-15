@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC03_NavigateToCheckOutPage</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0249b17b-1a95-4494-8586-a4a979ccecb9</testCaseGuid>
+</TestCaseEntity>

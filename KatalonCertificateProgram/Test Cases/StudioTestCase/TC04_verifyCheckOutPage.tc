@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC04_verifyCheckOutPage</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ea420f3a-88a5-4fc6-8c36-c3fdcf94b6c4</testCaseGuid>
+</TestCaseEntity>

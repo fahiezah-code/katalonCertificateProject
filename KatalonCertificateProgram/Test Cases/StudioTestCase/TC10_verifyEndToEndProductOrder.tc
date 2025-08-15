@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC10_verifyEndToEndProductOrder</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7750174a-ee8d-4caa-ab2d-4940d4ea0cb2</testCaseGuid>
+</TestCaseEntity>

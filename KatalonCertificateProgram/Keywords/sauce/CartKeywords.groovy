@@ -1,0 +1,47 @@
+package sauce
+
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+
+import com.kms.katalon.core.annotation.Keyword
+import com.kms.katalon.core.checkpoint.Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling
+import com.kms.katalon.core.testcase.TestCase
+import com.kms.katalon.core.testdata.TestData
+import com.kms.katalon.core.testobject.TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+
+import internal.GlobalVariable
+
+public class CartKeywords {
+
+	@Keyword
+	def addFirstItemToCart() {
+		
+		WebUI.delay(3)
+		WebUI.click(findTestObject('Page_inventory/btn_AddToCart_FirstItem'))
+		//WebUI.verifyElementText(findTestObject('Page_Inventory/icon_CartBadge'),1)
+		WebUI.delay(3)
+		int cartCount = 1
+		WebUI.verifyElementText(findTestObject('Page_Inventory/icon_CartBadge'), cartCount.toString())
+	}
+
+	@Keyword
+	def removeFirstItemFromCart() {
+		WebUI.click(findTestObject('Page_Inventory/btn_Remove_FirstItem'))
+		WebUI.verifyElementNotPresent(findTestObject('Page_Inventory/icon_CartBadge'),3)
+	}
+
+	@Keyword
+	def goToCart() {
+		WebUI.click(findTestObject('Page_Inventory/icon_Cart'))
+		WebUI.verifyElementPresent(findTestObject('Page_Cart/btn_Checkout'), 10)
+	}
+}
