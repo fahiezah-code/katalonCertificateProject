@@ -1,0 +1,424 @@
+Warning: NLS unused message: QTEST in: com.kms.katalon.constants.globalMessages
+Warning: NLS missing message: QTEST_NAME in: com.kms.katalon.constants.globalMessages
+2025-08-15 12:07:01.850 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/SauceDemoTestEndToEnd
+2025-08-15 12:07:01.912 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Fahiezah
+2025-08-15 12:07:01.912 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = KatalonCertificateProgram
+2025-08-15 12:07:01.913 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = hthuzar - macbookpro
+2025-08-15 12:07:01.913 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Mac OS X 64bit
+2025-08-15 12:07:01.913 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.133
+2025-08-15 12:07:01.913 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.2.4.0
+2025-08-15 12:07:02.129 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-15 12:07:02.130 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/sacueDemo/Cart/TC_03_AddItemtoCart
+2025-08-15 12:07:02.290 DEBUG testcase.TC_03_AddItemtoCart             - 1: lk = new sauce.LoginKeywords()
+2025-08-15 12:07:02.294 DEBUG testcase.TC_03_AddItemtoCart             - 2: ck = new sauce.CartKeywords()
+2025-08-15 12:07:02.298 DEBUG testcase.TC_03_AddItemtoCart             - 3: lk.openLoginPage()
+2025-08-15 12:07:02.383 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-08-15 12:07:02.400 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 15, 2025 12:07:03 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 135; Please update to a Selenium version that supports CDP version 139
+2025-08-15 12:07:04.163 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 725ac0625129a5003dfe5b4d9d0b8370
+2025-08-15 12:07:04.164 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 139.0.7258.128
+2025-08-15 12:07:04.164 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2025-08-15 12:07:04.164 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-15 12:07:04.167 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-15 12:07:06.508 DEBUG testcase.TC_03_AddItemtoCart             - 4: lk.login("standard_user", "secret_sauce")
+2025-08-15 12:07:07.912 DEBUG testcase.TC_03_AddItemtoCart             - 5: lk.assertLoginSuccess()
+2025-08-15 12:07:07.932 DEBUG testcase.TC_03_AddItemtoCart             - 6: ck.addFirstItemToCart()
+2025-08-15 12:07:45.406 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.xpath: //span[@class='shopping_cart_badge']
+'. Please recheck the objects properties to make sure the desired element is located. 
+2025-08-15 12:07:45.409 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - [SELF-HEALING] Failed to find element with id 'Object Repository/Page_Inventory/icon_CartBadge'. Try using Self-healing.
+2025-08-15 12:07:46.419 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - [SELF-HEALING] No working XPath is found.
+2025-08-15 12:07:47.527 INFO  c.k.k.c.webui.common.WebUiCommonHelper   - Unable to find the element located by 'By.xpath: //*[@data-test = 'shopping-cart-badge']'. Please recheck the objects properties to make sure the desired element is located. 
+2025-08-15 12:07:47.539 WARN  c.k.k.c.webui.common.WebUiCommonHelper   - [SELF-HEALING] Cannot find elements when the selector is null
+2025-08-15 12:07:47.684 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Page_Inventory/icon_CartBadge' located by '//span[@class='shopping_cart_badge']
+' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Page_Inventory/icon_CartBadge' located by '//span[@class='shopping_cart_badge']
+' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementTextKeyword$_verifyElementText_closure1.doCall(VerifyElementTextKeyword.groovy:64)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementTextKeyword$_verifyElementText_closure1.call(VerifyElementTextKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:35)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementTextKeyword.verifyElementText(VerifyElementTextKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementTextKeyword.execute(VerifyElementTextKeyword.groovy:40)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementText(WebUiBuiltInKeywords.groovy:4994)
+	at sauce.CartKeywords.addFirstItemToCart(CartKeywords.groovy:33)
+	at TC_03_AddItemtoCart.run(TC_03_AddItemtoCart:28)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1755230820543.run(TempTestSuite1755230820543.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-08-15 12:07:47.797 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Verify element text of test object 'Object Repository/Page_Inventory/icon_CartBadge' FAILED. (Root cause: com.kms.katalon.core.exception.StepFailedException: Verify element text of test object 'Object Repository/Page_Inventory/icon_CartBadge' FAILED.
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:43)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementTextKeyword.verifyElementText(VerifyElementTextKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementTextKeyword.execute(VerifyElementTextKeyword.groovy:40)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementText(WebUiBuiltInKeywords.groovy:4994)
+	at sauce.CartKeywords.addFirstItemToCart(CartKeywords.groovy:33)
+	at TC_03_AddItemtoCart.run(TC_03_AddItemtoCart:28)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1755230820543.run(TempTestSuite1755230820543.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Page_Inventory/icon_CartBadge' located by '//span[@class='shopping_cart_badge']
+' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementTextKeyword$_verifyElementText_closure1.doCall(VerifyElementTextKeyword.groovy:64)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementTextKeyword$_verifyElementText_closure1.call(VerifyElementTextKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:35)
+	... 21 more
+)
+2025-08-15 12:07:47.798 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/sacueDemo/Cart/TC_03_AddItemtoCart FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Verify element text of test object 'Object Repository/Page_Inventory/icon_CartBadge' FAILED.
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:43)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementTextKeyword.verifyElementText(VerifyElementTextKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementTextKeyword.execute(VerifyElementTextKeyword.groovy:40)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementText(WebUiBuiltInKeywords.groovy:4994)
+	at sauce.CartKeywords.addFirstItemToCart(CartKeywords.groovy:33)
+	at TC_03_AddItemtoCart.run(TC_03_AddItemtoCart:28)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1755230820543.run(TempTestSuite1755230820543.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Page_Inventory/icon_CartBadge' located by '//span[@class='shopping_cart_badge']
+' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementTextKeyword$_verifyElementText_closure1.doCall(VerifyElementTextKeyword.groovy:64)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementTextKeyword$_verifyElementText_closure1.call(VerifyElementTextKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:35)
+	... 21 more
+
+2025-08-15 12:07:47.799 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/sacueDemo/Cart/TC_03_AddItemtoCart
+2025-08-15 12:07:47.803 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-15 12:07:47.803 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/sacueDemo/Cart/TC_03_AddItemtoCart
+2025-08-15 12:07:47.808 DEBUG testcase.TC_03_AddItemtoCart             - 1: lk = new sauce.LoginKeywords()
+2025-08-15 12:07:47.808 DEBUG testcase.TC_03_AddItemtoCart             - 2: ck = new sauce.CartKeywords()
+2025-08-15 12:07:47.808 DEBUG testcase.TC_03_AddItemtoCart             - 3: lk.openLoginPage()
+2025-08-15 12:07:47.810 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-08-15 12:07:48.038 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-08-15 12:07:48.039 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 15, 2025 12:07:48 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 135; Please update to a Selenium version that supports CDP version 139
+2025-08-15 12:07:49.220 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 62977bcbe19860b88f08157b78874ecd
+2025-08-15 12:07:49.220 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 139.0.7258.128
+2025-08-15 12:07:49.220 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2025-08-15 12:07:49.220 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-15 12:07:49.221 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-15 12:07:51.610 DEBUG testcase.TC_03_AddItemtoCart             - 4: lk.login("standard_user", "secret_sauce")
+2025-08-15 12:07:53.007 DEBUG testcase.TC_03_AddItemtoCart             - 5: lk.assertLoginSuccess()
+2025-08-15 12:07:53.013 DEBUG testcase.TC_03_AddItemtoCart             - 6: ck.addFirstItemToCart()
+2025-08-15 12:07:59.524 DEBUG testcase.TC_03_AddItemtoCart             - 7: ck.goToCart()
+2025-08-15 12:08:00.207 DEBUG testcase.TC_03_AddItemtoCart             - 8: lk.logoutIfLoggedIn()
+2025-08-15 12:08:00.209 WARN  c.k.k.core.testobject.ObjectRepository   - Test object with id 'Object Repository/Page_Inventory/btn_Menu' does not exist
+2025-08-15 12:08:00.220 WARN  c.k.k.core.testobject.ObjectRepository   - Test object with id 'Object Repository/' does not exist
+2025-08-15 12:08:00.221 WARN  c.k.k.core.keyword.internal.KeywordMain  - Unable to verify object is present (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify object is present
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:43)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at TC_03_AddItemtoCart.run(TC_03_AddItemtoCart:30)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:405)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1755230820543.run(TempTestSuite1755230820543.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: java.lang.IllegalArgumentException: Object is null
+	at com.kms.katalon.core.helper.KeywordHelper.checkTestObjectParameter(KeywordHelper.java:33)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:76)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:35)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at Script1755224911560.run(Script1755224911560.groovy:30)
+	... 16 more
+)
+2025-08-15 12:08:00.435 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/sacueDemo/Cart/TC_03_AddItemtoCart
+2025-08-15 12:08:00.438 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-15 12:08:00.438 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/sacueDemo/Cart/TC_04_RemoveItemFromCart
+2025-08-15 12:08:00.457 DEBUG testcase.TC_04_RemoveItemFromCart        - 1: lk = new sauce.LoginKeywords()
+2025-08-15 12:08:00.458 DEBUG testcase.TC_04_RemoveItemFromCart        - 2: ck = new sauce.CartKeywords()
+2025-08-15 12:08:00.459 DEBUG testcase.TC_04_RemoveItemFromCart        - 3: lk.openLoginPage()
+2025-08-15 12:08:00.461 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-08-15 12:08:00.461 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 15, 2025 12:08:01 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 135; Please update to a Selenium version that supports CDP version 139
+2025-08-15 12:08:01.642 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 34ded086e21a86598875e1e6440f88cb
+2025-08-15 12:08:01.642 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 139.0.7258.128
+2025-08-15 12:08:01.642 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2025-08-15 12:08:01.642 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-15 12:08:01.643 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-15 12:08:03.837 DEBUG testcase.TC_04_RemoveItemFromCart        - 4: lk.login("standard_user", "secret_sauce")
+2025-08-15 12:08:05.218 DEBUG testcase.TC_04_RemoveItemFromCart        - 5: lk.assertLoginSuccess()
+2025-08-15 12:08:05.230 DEBUG testcase.TC_04_RemoveItemFromCart        - 6: ck.addFirstItemToCart()
+2025-08-15 12:08:11.766 DEBUG testcase.TC_04_RemoveItemFromCart        - 7: ck.removeFirstItemFromCart()
+2025-08-15 12:08:12.486 DEBUG testcase.TC_04_RemoveItemFromCart        - 8: lk.logoutIfLoggedIn()
+2025-08-15 12:08:12.486 WARN  c.k.k.core.testobject.ObjectRepository   - Test object with id 'Object Repository/Page_Inventory/btn_Menu' does not exist
+2025-08-15 12:08:12.488 WARN  c.k.k.core.testobject.ObjectRepository   - Test object with id 'Object Repository/' does not exist
+2025-08-15 12:08:12.488 WARN  c.k.k.core.keyword.internal.KeywordMain  - Unable to verify object is present (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify object is present
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:43)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at TC_04_RemoveItemFromCart.run(TC_04_RemoveItemFromCart:30)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1755230820543.run(TempTestSuite1755230820543.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: java.lang.IllegalArgumentException: Object is null
+	at com.kms.katalon.core.helper.KeywordHelper.checkTestObjectParameter(KeywordHelper.java:33)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:76)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:35)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at Script1755229632683.run(Script1755229632683.groovy:30)
+	... 15 more
+)
+2025-08-15 12:08:12.688 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/sacueDemo/Cart/TC_04_RemoveItemFromCart
+2025-08-15 12:08:12.691 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-15 12:08:12.691 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/sacueDemo/CheckOut/TC05_CompletePurchase
+2025-08-15 12:08:12.711 DEBUG testcase.TC05_CompletePurchase           - 1: lk = new sauce.LoginKeywords()
+2025-08-15 12:08:12.712 DEBUG testcase.TC05_CompletePurchase           - 2: ck = new sauce.CartKeywords()
+2025-08-15 12:08:12.713 DEBUG testcase.TC05_CompletePurchase           - 3: checkout = new sauce.CheckoutKeywords()
+2025-08-15 12:08:12.715 DEBUG testcase.TC05_CompletePurchase           - 4: lk.openLoginPage()
+2025-08-15 12:08:12.716 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-08-15 12:08:12.717 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 15, 2025 12:08:13 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 135; Please update to a Selenium version that supports CDP version 139
+2025-08-15 12:08:13.900 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = d62f079ce8cecf5ae5f26f3b13fc6b9e
+2025-08-15 12:08:13.900 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 139.0.7258.128
+2025-08-15 12:08:13.900 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2025-08-15 12:08:13.900 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-15 12:08:13.901 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-15 12:08:16.181 DEBUG testcase.TC05_CompletePurchase           - 5: lk.login("standard_user", "secret_sauce")
+2025-08-15 12:08:17.540 DEBUG testcase.TC05_CompletePurchase           - 6: lk.assertLoginSuccess()
+2025-08-15 12:08:17.548 DEBUG testcase.TC05_CompletePurchase           - 7: ck.addFirstItemToCart()
+2025-08-15 12:08:24.080 DEBUG testcase.TC05_CompletePurchase           - 8: ck.goToCart()
+2025-08-15 12:08:24.773 DEBUG testcase.TC05_CompletePurchase           - 9: checkout.completeCheckout("standar", "user", "2342525")
+2025-08-15 12:08:30.122 DEBUG testcase.TC05_CompletePurchase           - 10: lk.logoutIfLoggedIn()
+2025-08-15 12:08:30.123 WARN  c.k.k.core.testobject.ObjectRepository   - Test object with id 'Object Repository/Page_Inventory/btn_Menu' does not exist
+2025-08-15 12:08:30.126 WARN  c.k.k.core.testobject.ObjectRepository   - Test object with id 'Object Repository/' does not exist
+2025-08-15 12:08:30.127 WARN  c.k.k.core.keyword.internal.KeywordMain  - Unable to verify object is present (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify object is present
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:43)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at TC05_CompletePurchase.run(TC05_CompletePurchase:33)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1755230820543.run(TempTestSuite1755230820543.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: java.lang.IllegalArgumentException: Object is null
+	at com.kms.katalon.core.helper.KeywordHelper.checkTestObjectParameter(KeywordHelper.java:33)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:76)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:35)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at Script1755229950916.run(Script1755229950916.groovy:33)
+	... 15 more
+)
+2025-08-15 12:08:30.339 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/sacueDemo/CheckOut/TC05_CompletePurchase
+2025-08-15 12:08:30.341 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-15 12:08:30.341 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/sacueDemo/Login/TC_01_valid_login
+2025-08-15 12:08:30.356 DEBUG testcase.TC_01_valid_login               - 1: lk = new sauce.LoginKeywords()
+2025-08-15 12:08:30.357 DEBUG testcase.TC_01_valid_login               - 2: lk.openLoginPage()
+2025-08-15 12:08:30.358 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-08-15 12:08:30.358 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 15, 2025 12:08:31 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 135; Please update to a Selenium version that supports CDP version 139
+2025-08-15 12:08:31.515 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = fdb9786ed9a407bb334b6fb7e38d531a
+2025-08-15 12:08:31.515 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 139.0.7258.128
+2025-08-15 12:08:31.515 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2025-08-15 12:08:31.515 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-15 12:08:31.516 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-15 12:08:33.705 DEBUG testcase.TC_01_valid_login               - 3: lk.login("standard_user", "secret_sauce")
+2025-08-15 12:08:35.039 DEBUG testcase.TC_01_valid_login               - 4: lk.assertLoginSuccess()
+2025-08-15 12:08:35.060 DEBUG testcase.TC_01_valid_login               - 5: lk.logoutIfLoggedIn()
+2025-08-15 12:08:35.060 WARN  c.k.k.core.testobject.ObjectRepository   - Test object with id 'Object Repository/Page_Inventory/btn_Menu' does not exist
+2025-08-15 12:08:35.061 WARN  c.k.k.core.testobject.ObjectRepository   - Test object with id 'Object Repository/' does not exist
+2025-08-15 12:08:35.061 WARN  c.k.k.core.keyword.internal.KeywordMain  - Unable to verify object is present (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify object is present
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:43)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at TC_01_valid_login.run(TC_01_valid_login:25)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1755230820543.run(TempTestSuite1755230820543.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: java.lang.IllegalArgumentException: Object is null
+	at com.kms.katalon.core.helper.KeywordHelper.checkTestObjectParameter(KeywordHelper.java:33)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:76)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:35)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at Script1755217664680.run(Script1755217664680.groovy:25)
+	... 15 more
+)
+2025-08-15 12:08:35.274 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/sacueDemo/Login/TC_01_valid_login
+2025-08-15 12:08:35.277 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-15 12:08:35.277 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/sacueDemo/Login/TC_02_invalid_login
+2025-08-15 12:08:35.292 DEBUG testcase.TC_02_invalid_login             - 1: lk = new sauce.LoginKeywords()
+2025-08-15 12:08:35.292 DEBUG testcase.TC_02_invalid_login             - 2: lk.openLoginPage()
+2025-08-15 12:08:35.294 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-08-15 12:08:35.294 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 15, 2025 12:08:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 135; Please update to a Selenium version that supports CDP version 139
+2025-08-15 12:08:36.465 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = d0b418f4c35cbdd6e3d44980cd3649b0
+2025-08-15 12:08:36.466 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 139.0.7258.128
+2025-08-15 12:08:36.466 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2025-08-15 12:08:36.466 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-15 12:08:36.466 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-15 12:08:38.739 DEBUG testcase.TC_02_invalid_login             - 3: lk.login("locked_out_user", "secret_sauce")
+2025-08-15 12:08:40.123 DEBUG testcase.TC_02_invalid_login             - 4: lk.assertLoginFailure()
+2025-08-15 12:09:10.148 DEBUG testcase.TC_02_invalid_login             - 5: lk.logoutIfLoggedIn()
+2025-08-15 12:09:10.149 WARN  c.k.k.core.testobject.ObjectRepository   - Test object with id 'Object Repository/Page_Inventory/btn_Menu' does not exist
+2025-08-15 12:09:10.150 WARN  c.k.k.core.testobject.ObjectRepository   - Test object with id 'Object Repository/' does not exist
+2025-08-15 12:09:10.150 WARN  c.k.k.core.keyword.internal.KeywordMain  - Unable to verify object is present (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify object is present
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:43)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at TC_02_invalid_login.run(TC_02_invalid_login:26)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1755230820543.run(TempTestSuite1755230820543.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: java.lang.IllegalArgumentException: Object is null
+	at com.kms.katalon.core.helper.KeywordHelper.checkTestObjectParameter(KeywordHelper.java:33)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:76)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:35)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at Script1755217847464.run(Script1755217847464.groovy:26)
+	... 15 more
+)
+2025-08-15 12:09:10.348 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/sacueDemo/Login/TC_02_invalid_login
+2025-08-15 12:09:10.362 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2025-08-15 12:09:10.363 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/SauceDemoTestEndToEnd
+2025-08-15 12:09:10.363 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

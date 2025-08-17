@@ -1,0 +1,502 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="SauceDemoTestEndToEnd" time="128.445" tests="5" failures="0" errors="0">
+   <testsuite name="SauceDemoTestEndToEnd" tests="5" failures="0" errors="0" time="128.445" skipped="0" timestamp="2025-08-15T04:07:01.904Z" hostname="hthuzar - macbookpro" id="Test Suites/SauceDemoTestEndToEnd">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="/Users/hthuzar/Documents/2025-March/katalonCertificateProject/KatalonCertificateProgram/Reports/20250815_120659/SauceDemoTestEndToEnd/20250815_120700"/>
+         <property name="logFiles" value="/Users/hthuzar/Documents/2025-March/katalonCertificateProject/KatalonCertificateProgram/Reports/20250815_120659/SauceDemoTestEndToEnd/20250815_120700/execution0.log, /Users/hthuzar/Documents/2025-March/katalonCertificateProject/KatalonCertificateProgram/Reports/20250815_120659/SauceDemoTestEndToEnd/20250815_120700/console0.log"/>
+         <property name="attachments" value="/Users/hthuzar/Documents/2025-March/katalonCertificateProject/KatalonCertificateProgram/Reports/20250815_120659/SauceDemoTestEndToEnd/20250815_120700/1755230867544.png, /Users/hthuzar/Documents/2025-March/katalonCertificateProject/KatalonCertificateProgram/Reports/20250815_120659/SauceDemoTestEndToEnd/20250815_120700/1755230867685.png"/>
+         <property name="hostName" value="hthuzar - macbookpro"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="katalonVersion" value="10.2.4.0"/>
+         <property name="browser" value="Chrome 139.0.7258.128"/>
+         <property name="userFullName" value="Fahiezah"/>
+         <property name="hostAddress" value="192.168.1.133"/>
+         <property name="sessionId" value="d0b418f4c35cbdd6e3d44980cd3649b0"/>
+         <property name="projectName" value="KatalonCertificateProgram"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Mac OS X"/>
+      </properties>
+      <testcase name="Test Cases/sacueDemo/Cart/TC_03_AddItemtoCart" time="12.633" classname="Test Cases/sacueDemo/Cart/TC_03_AddItemtoCart" status="PASSED">
+         <system-out><![CDATA[15-08-2025T12:07:47 - [TEST_CASE][PASSED] - Test Cases/sacueDemo/Cart/TC_03_AddItemtoCart: Test Cases/sacueDemo/Cart/TC_03_AddItemtoCart
+
+15-08-2025T12:07:47 - [TEST_STEP][PASSED] - lk = new sauce.LoginKeywords(): null
+
+15-08-2025T12:07:47 - [TEST_STEP][PASSED] - ck = new sauce.CartKeywords(): null
+
+15-08-2025T12:07:47 - [TEST_STEP][PASSED] - lk.openLoginPage(): Object 'Object Repository/Page_Login/input_Username' is present
+
+15-08-2025T12:07:47 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+15-08-2025T12:07:48 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-08-2025T12:07:48 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-08-2025T12:07:49 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+15-08-2025T12:07:49 - [MESSAGE][PASSED] - Current window maximized
+
+15-08-2025T12:07:49 - [MESSAGE][PASSED] - Navigate to 'https://www.saucedemo.com/' successfully
+
+15-08-2025T12:07:51 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Login/input_Username' is present
+
+15-08-2025T12:07:51 - [TEST_STEP][PASSED] - lk.login("standard_user", "secret_sauce"): Object: 'Object Repository/Page_Login/button_Login' is clicked on
+
+15-08-2025T12:07:52 - [MESSAGE][PASSED] - Text 'standard_user' is set on object 'Object Repository/Page_Login/input_Username'
+
+15-08-2025T12:07:52 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/Page_Login/input_Password'
+
+15-08-2025T12:07:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/button_Login' is clicked on
+
+15-08-2025T12:07:53 - [TEST_STEP][PASSED] - lk.assertLoginSuccess(): Actual text 'Swag Labs' and expected text 'Swag Labs' are matched 
+
+15-08-2025T12:07:53 - [MESSAGE][PASSED] - Current window's title is: 'Swag Labs'
+
+15-08-2025T12:07:53 - [MESSAGE][PASSED] - Actual text 'Swag Labs' and expected text 'Swag Labs' are matched 
+
+15-08-2025T12:07:53 - [TEST_STEP][PASSED] - ck.addFirstItemToCart(): Actual text and expected text of test object 'Object Repository/Page_Inventory/icon_CartBadge' are matched.
+
+15-08-2025T12:07:56 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+15-08-2025T12:07:56 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_inventory/btn_AddToCart_FirstItem' is clicked on
+
+15-08-2025T12:07:59 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+15-08-2025T12:07:59 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Page_Inventory/icon_CartBadge' are matched.
+
+15-08-2025T12:07:59 - [TEST_STEP][PASSED] - ck.goToCart(): Object 'Object Repository/Page_Cart/btn_Checkout' is present
+
+15-08-2025T12:07:59 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Inventory/icon_Cart' is clicked on
+
+15-08-2025T12:08:00 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Cart/btn_Checkout' is present
+
+15-08-2025T12:08:00 - [TEST_STEP][PASSED] - lk.logoutIfLoggedIn(): Browser is closed
+
+15-08-2025T12:08:00 - [MESSAGE][WARNING] - Test object with id 'Object Repository/Page_Inventory/btn_Menu' does not exist
+
+15-08-2025T12:08:00 - [MESSAGE][WARNING] - Test object with id 'Object Repository/' does not exist
+
+15-08-2025T12:08:00 - [MESSAGE][WARNING] - Unable to verify object is present (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify object is present
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:43)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at TC_03_AddItemtoCart.run(TC_03_AddItemtoCart:30)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:405)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1755230820543.run(TempTestSuite1755230820543.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: java.lang.IllegalArgumentException: Object is null
+	at com.kms.katalon.core.helper.KeywordHelper.checkTestObjectParameter(KeywordHelper.java:33)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:76)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:35)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at Script1755224911560.run(Script1755224911560.groovy:30)
+	... 16 more
+)
+
+15-08-2025T12:08:00 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/sacueDemo/Cart/TC_04_RemoveItemFromCart" time="12.25" classname="Test Cases/sacueDemo/Cart/TC_04_RemoveItemFromCart" status="PASSED">
+         <system-out><![CDATA[15-08-2025T12:08:00 - [TEST_CASE][PASSED] - Test Cases/sacueDemo/Cart/TC_04_RemoveItemFromCart: Test Cases/sacueDemo/Cart/TC_04_RemoveItemFromCart
+
+15-08-2025T12:08:00 - [TEST_STEP][PASSED] - lk = new sauce.LoginKeywords(): null
+
+15-08-2025T12:08:00 - [TEST_STEP][PASSED] - ck = new sauce.CartKeywords(): null
+
+15-08-2025T12:08:00 - [TEST_STEP][PASSED] - lk.openLoginPage(): Object 'Object Repository/Page_Login/input_Username' is present
+
+15-08-2025T12:08:00 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-08-2025T12:08:00 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-08-2025T12:08:01 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+15-08-2025T12:08:02 - [MESSAGE][PASSED] - Current window maximized
+
+15-08-2025T12:08:02 - [MESSAGE][PASSED] - Navigate to 'https://www.saucedemo.com/' successfully
+
+15-08-2025T12:08:03 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Login/input_Username' is present
+
+15-08-2025T12:08:03 - [TEST_STEP][PASSED] - lk.login("standard_user", "secret_sauce"): Object: 'Object Repository/Page_Login/button_Login' is clicked on
+
+15-08-2025T12:08:04 - [MESSAGE][PASSED] - Text 'standard_user' is set on object 'Object Repository/Page_Login/input_Username'
+
+15-08-2025T12:08:04 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/Page_Login/input_Password'
+
+15-08-2025T12:08:05 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/button_Login' is clicked on
+
+15-08-2025T12:08:05 - [TEST_STEP][PASSED] - lk.assertLoginSuccess(): Actual text 'Swag Labs' and expected text 'Swag Labs' are matched 
+
+15-08-2025T12:08:05 - [MESSAGE][PASSED] - Current window's title is: 'Swag Labs'
+
+15-08-2025T12:08:05 - [MESSAGE][PASSED] - Actual text 'Swag Labs' and expected text 'Swag Labs' are matched 
+
+15-08-2025T12:08:05 - [TEST_STEP][PASSED] - ck.addFirstItemToCart(): Actual text and expected text of test object 'Object Repository/Page_Inventory/icon_CartBadge' are matched.
+
+15-08-2025T12:08:08 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+15-08-2025T12:08:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_inventory/btn_AddToCart_FirstItem' is clicked on
+
+15-08-2025T12:08:11 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+15-08-2025T12:08:11 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Page_Inventory/icon_CartBadge' are matched.
+
+15-08-2025T12:08:11 - [TEST_STEP][PASSED] - ck.removeFirstItemFromCart(): Web element with id: 'Object Repository/Page_Inventory/icon_CartBadge' located by 'By.xpath: //span[@class='shopping_cart_badge']
+' is not present after '3' second(s)
+
+15-08-2025T12:08:12 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Inventory/btn_Remove_FirstItem' is clicked on
+
+15-08-2025T12:08:12 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Page_Inventory/icon_CartBadge' located by 'By.xpath: //span[@class='shopping_cart_badge']
+' is not present after '3' second(s)
+
+15-08-2025T12:08:12 - [TEST_STEP][PASSED] - lk.logoutIfLoggedIn(): Browser is closed
+
+15-08-2025T12:08:12 - [MESSAGE][WARNING] - Test object with id 'Object Repository/Page_Inventory/btn_Menu' does not exist
+
+15-08-2025T12:08:12 - [MESSAGE][WARNING] - Test object with id 'Object Repository/' does not exist
+
+15-08-2025T12:08:12 - [MESSAGE][WARNING] - Unable to verify object is present (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify object is present
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:43)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at TC_04_RemoveItemFromCart.run(TC_04_RemoveItemFromCart:30)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1755230820543.run(TempTestSuite1755230820543.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: java.lang.IllegalArgumentException: Object is null
+	at com.kms.katalon.core.helper.KeywordHelper.checkTestObjectParameter(KeywordHelper.java:33)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:76)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:35)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at Script1755229632683.run(Script1755229632683.groovy:30)
+	... 15 more
+)
+
+15-08-2025T12:08:12 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/sacueDemo/CheckOut/TC05_CompletePurchase" time="17.648" classname="Test Cases/sacueDemo/CheckOut/TC05_CompletePurchase" status="PASSED">
+         <system-out><![CDATA[15-08-2025T12:08:12 - [TEST_CASE][PASSED] - Test Cases/sacueDemo/CheckOut/TC05_CompletePurchase: Test Cases/sacueDemo/CheckOut/TC05_CompletePurchase
+
+15-08-2025T12:08:12 - [TEST_STEP][PASSED] - lk = new sauce.LoginKeywords(): null
+
+15-08-2025T12:08:12 - [TEST_STEP][PASSED] - ck = new sauce.CartKeywords(): null
+
+15-08-2025T12:08:12 - [TEST_STEP][PASSED] - checkout = new sauce.CheckoutKeywords(): null
+
+15-08-2025T12:08:12 - [TEST_STEP][PASSED] - lk.openLoginPage(): Object 'Object Repository/Page_Login/input_Username' is present
+
+15-08-2025T12:08:12 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-08-2025T12:08:12 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-08-2025T12:08:13 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+15-08-2025T12:08:14 - [MESSAGE][PASSED] - Current window maximized
+
+15-08-2025T12:08:14 - [MESSAGE][PASSED] - Navigate to 'https://www.saucedemo.com/' successfully
+
+15-08-2025T12:08:16 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Login/input_Username' is present
+
+15-08-2025T12:08:16 - [TEST_STEP][PASSED] - lk.login("standard_user", "secret_sauce"): Object: 'Object Repository/Page_Login/button_Login' is clicked on
+
+15-08-2025T12:08:16 - [MESSAGE][PASSED] - Text 'standard_user' is set on object 'Object Repository/Page_Login/input_Username'
+
+15-08-2025T12:08:17 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/Page_Login/input_Password'
+
+15-08-2025T12:08:17 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/button_Login' is clicked on
+
+15-08-2025T12:08:17 - [TEST_STEP][PASSED] - lk.assertLoginSuccess(): Actual text 'Swag Labs' and expected text 'Swag Labs' are matched 
+
+15-08-2025T12:08:17 - [MESSAGE][PASSED] - Current window's title is: 'Swag Labs'
+
+15-08-2025T12:08:17 - [MESSAGE][PASSED] - Actual text 'Swag Labs' and expected text 'Swag Labs' are matched 
+
+15-08-2025T12:08:17 - [TEST_STEP][PASSED] - ck.addFirstItemToCart(): Actual text and expected text of test object 'Object Repository/Page_Inventory/icon_CartBadge' are matched.
+
+15-08-2025T12:08:20 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+15-08-2025T12:08:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_inventory/btn_AddToCart_FirstItem' is clicked on
+
+15-08-2025T12:08:23 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+15-08-2025T12:08:24 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/Page_Inventory/icon_CartBadge' are matched.
+
+15-08-2025T12:08:24 - [TEST_STEP][PASSED] - ck.goToCart(): Object 'Object Repository/Page_Cart/btn_Checkout' is present
+
+15-08-2025T12:08:24 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Inventory/icon_Cart' is clicked on
+
+15-08-2025T12:08:24 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Cart/btn_Checkout' is present
+
+15-08-2025T12:08:24 - [TEST_STEP][PASSED] - checkout.completeCheckout("standar", "user", "2342525"): Object 'Object Repository/Page_Checkout/lbl_Complete' is present
+
+15-08-2025T12:08:25 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Cart/btn_Checkout' is clicked on
+
+15-08-2025T12:08:25 - [MESSAGE][PASSED] - Text 'standar' is set on object 'Object Repository/Page_Checkout/txt_FirstName'
+
+15-08-2025T12:08:27 - [MESSAGE][PASSED] - Text 'user' is set on object 'Object Repository/Page_Checkout/txt_LastName'
+
+15-08-2025T12:08:28 - [MESSAGE][PASSED] - Text '2342525' is set on object 'Object Repository/Page_Checkout/txt_PostalCode'
+
+15-08-2025T12:08:28 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Checkout/btn_Continue' is clicked on
+
+15-08-2025T12:08:29 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Checkout/btn_Finish' is present
+
+15-08-2025T12:08:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Checkout/btn_Finish' is clicked on
+
+15-08-2025T12:08:30 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Checkout/lbl_Complete' is present
+
+15-08-2025T12:08:30 - [TEST_STEP][PASSED] - lk.logoutIfLoggedIn(): Browser is closed
+
+15-08-2025T12:08:30 - [MESSAGE][WARNING] - Test object with id 'Object Repository/Page_Inventory/btn_Menu' does not exist
+
+15-08-2025T12:08:30 - [MESSAGE][WARNING] - Test object with id 'Object Repository/' does not exist
+
+15-08-2025T12:08:30 - [MESSAGE][WARNING] - Unable to verify object is present (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify object is present
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:43)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at TC05_CompletePurchase.run(TC05_CompletePurchase:33)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1755230820543.run(TempTestSuite1755230820543.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: java.lang.IllegalArgumentException: Object is null
+	at com.kms.katalon.core.helper.KeywordHelper.checkTestObjectParameter(KeywordHelper.java:33)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:76)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:35)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at Script1755229950916.run(Script1755229950916.groovy:33)
+	... 15 more
+)
+
+15-08-2025T12:08:30 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/sacueDemo/Login/TC_01_valid_login" time="4.934" classname="Test Cases/sacueDemo/Login/TC_01_valid_login" status="PASSED">
+         <system-out><![CDATA[15-08-2025T12:08:30 - [TEST_CASE][PASSED] - Test Cases/sacueDemo/Login/TC_01_valid_login: Test Cases/sacueDemo/Login/TC_01_valid_login
+
+15-08-2025T12:08:30 - [TEST_STEP][PASSED] - lk = new sauce.LoginKeywords(): null
+
+15-08-2025T12:08:30 - [TEST_STEP][PASSED] - lk.openLoginPage(): Object 'Object Repository/Page_Login/input_Username' is present
+
+15-08-2025T12:08:30 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-08-2025T12:08:30 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-08-2025T12:08:31 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+15-08-2025T12:08:31 - [MESSAGE][PASSED] - Current window maximized
+
+15-08-2025T12:08:32 - [MESSAGE][PASSED] - Navigate to 'https://www.saucedemo.com/' successfully
+
+15-08-2025T12:08:33 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Login/input_Username' is present
+
+15-08-2025T12:08:33 - [TEST_STEP][PASSED] - lk.login("standard_user", "secret_sauce"): Object: 'Object Repository/Page_Login/button_Login' is clicked on
+
+15-08-2025T12:08:34 - [MESSAGE][PASSED] - Text 'standard_user' is set on object 'Object Repository/Page_Login/input_Username'
+
+15-08-2025T12:08:34 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/Page_Login/input_Password'
+
+15-08-2025T12:08:35 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/button_Login' is clicked on
+
+15-08-2025T12:08:35 - [TEST_STEP][PASSED] - lk.assertLoginSuccess(): Actual text 'Swag Labs' and expected text 'Swag Labs' are matched 
+
+15-08-2025T12:08:35 - [MESSAGE][PASSED] - Current window's title is: 'Swag Labs'
+
+15-08-2025T12:08:35 - [MESSAGE][PASSED] - Actual text 'Swag Labs' and expected text 'Swag Labs' are matched 
+
+15-08-2025T12:08:35 - [TEST_STEP][PASSED] - lk.logoutIfLoggedIn(): Browser is closed
+
+15-08-2025T12:08:35 - [MESSAGE][WARNING] - Test object with id 'Object Repository/Page_Inventory/btn_Menu' does not exist
+
+15-08-2025T12:08:35 - [MESSAGE][WARNING] - Test object with id 'Object Repository/' does not exist
+
+15-08-2025T12:08:35 - [MESSAGE][WARNING] - Unable to verify object is present (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify object is present
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:43)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at TC_01_valid_login.run(TC_01_valid_login:25)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1755230820543.run(TempTestSuite1755230820543.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: java.lang.IllegalArgumentException: Object is null
+	at com.kms.katalon.core.helper.KeywordHelper.checkTestObjectParameter(KeywordHelper.java:33)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:76)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:35)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at Script1755217664680.run(Script1755217664680.groovy:25)
+	... 15 more
+)
+
+15-08-2025T12:08:35 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/sacueDemo/Login/TC_02_invalid_login" time="35.072" classname="Test Cases/sacueDemo/Login/TC_02_invalid_login" status="PASSED">
+         <system-out><![CDATA[15-08-2025T12:08:35 - [TEST_CASE][PASSED] - Test Cases/sacueDemo/Login/TC_02_invalid_login: Test Cases/sacueDemo/Login/TC_02_invalid_login
+
+15-08-2025T12:08:35 - [TEST_STEP][PASSED] - lk = new sauce.LoginKeywords(): null
+
+15-08-2025T12:08:35 - [TEST_STEP][PASSED] - lk.openLoginPage(): Object 'Object Repository/Page_Login/input_Username' is present
+
+15-08-2025T12:08:35 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-08-2025T12:08:35 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-08-2025T12:08:36 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+15-08-2025T12:08:36 - [MESSAGE][PASSED] - Current window maximized
+
+15-08-2025T12:08:37 - [MESSAGE][PASSED] - Navigate to 'https://www.saucedemo.com/' successfully
+
+15-08-2025T12:08:38 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Login/input_Username' is present
+
+15-08-2025T12:08:38 - [TEST_STEP][PASSED] - lk.login("locked_out_user", "secret_sauce"): Object: 'Object Repository/Page_Login/button_Login' is clicked on
+
+15-08-2025T12:08:39 - [MESSAGE][PASSED] - Text 'locked_out_user' is set on object 'Object Repository/Page_Login/input_Username'
+
+15-08-2025T12:08:39 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/Page_Login/input_Password'
+
+15-08-2025T12:08:40 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/button_Login' is clicked on
+
+15-08-2025T12:08:40 - [TEST_STEP][PASSED] - lk.assertLoginFailure(): Object 'Object Repository/Page_Login/lbl_Error' is present
+
+15-08-2025T12:09:10 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Login/lbl_Error' is present
+
+15-08-2025T12:09:10 - [TEST_STEP][PASSED] - lk.logoutIfLoggedIn(): Browser is closed
+
+15-08-2025T12:09:10 - [MESSAGE][WARNING] - Test object with id 'Object Repository/Page_Inventory/btn_Menu' does not exist
+
+15-08-2025T12:09:10 - [MESSAGE][WARNING] - Test object with id 'Object Repository/' does not exist
+
+15-08-2025T12:09:10 - [MESSAGE][WARNING] - Unable to verify object is present (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify object is present
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:118)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:43)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at TC_02_invalid_login.run(TC_02_invalid_login:26)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1755230820543.run(TempTestSuite1755230820543.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: java.lang.IllegalArgumentException: Object is null
+	at com.kms.katalon.core.helper.KeywordHelper.checkTestObjectParameter(KeywordHelper.java:33)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:76)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:35)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:92)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1524)
+	at sauce.LoginKeywords.logoutIfLoggedIn(LoginKeywords.groovy:53)
+	at Script1755217847464.run(Script1755217847464.groovy:26)
+	... 15 more
+)
+
+15-08-2025T12:09:10 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[15-08-2025T12:07:01 - [TEST_SUITE][PASSED] - SauceDemoTestEndToEnd: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

@@ -1,0 +1,14 @@
+{
+  "id": "Test Suites/loginPageCollection",
+  "name": "loginPageCollection",
+  "reportFolder": "/Users/hthuzar/Documents/2025-March/katalonCertificateProject/KatalonCertificateProgram/Reports/20250814_232350/loginPageCollection/20250814_232350",
+  "startTime": 1755185034682,
+  "endTime": 1755185055554,
+  "totalPassedTestCases": "3",
+  "totalErrorTestCases": "0",
+  "totalFailedTestCases": "2",
+  "totalTestCases": "5",
+  "totalIncompleteTestCases": "0",
+  "totalSkippedTestCases": "0",
+  "description": ""
+}

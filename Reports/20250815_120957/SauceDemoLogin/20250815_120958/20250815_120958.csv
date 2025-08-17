@@ -1,0 +1,11 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+SauceDemoLogin,Chrome 139.0.7258.128,,,15-08-2025 12:10:03,15-08-2025 12:10:08,5.019s,PASSED
+,,,,,,,
+Test Cases/TC01_Login_Valid,Chrome 139.0.7258.128,,,15-08-2025 12:10:03,15-08-2025 12:10:03,0.143s,PASSED
+return null,Chrome 139.0.7258.128,,,15-08-2025 12:10:03,15-08-2025 12:10:03,0.001s,PASSED
+,,,,,,,
+Test Cases/TC01_OpenGoogle,Chrome 139.0.7258.128,,,15-08-2025 12:10:03,15-08-2025 12:10:08,4.677s,PASSED
+"openBrowser("""")",Chrome 139.0.7258.128,,,15-08-2025 12:10:03,15-08-2025 12:10:05,1.890s,PASSED
+"navigateToUrl(""https://google.com"")",Chrome 139.0.7258.128,,,15-08-2025 12:10:05,15-08-2025 12:10:05,0.516s,PASSED
+delay(2),Chrome 139.0.7258.128,,,15-08-2025 12:10:05,15-08-2025 12:10:07,2.023s,PASSED
+closeBrowser(),Chrome 139.0.7258.128,,,15-08-2025 12:10:07,15-08-2025 12:10:08,0.224s,PASSED

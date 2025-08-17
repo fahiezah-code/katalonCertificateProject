@@ -1,0 +1,16 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+order complete,Chrome 139.0.7258.67,,,14-08-2025 23:17:28,14-08-2025 23:17:41,12.785s,FAILED
+,,,,,,,
+Test Cases/StudioTestCase/TC01_Login,Chrome 139.0.7258.67,,GenAI,14-08-2025 23:17:28,14-08-2025 23:17:34,5.862s,PASSED
+"openBrowser(""https://www.saucedemo.com/"")",Chrome 139.0.7258.67,,,14-08-2025 23:17:29,14-08-2025 23:17:31,2.725s,PASSED
+maximizeWindow(),Chrome 139.0.7258.67,,,14-08-2025 23:17:31,14-08-2025 23:17:32,0.381s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login/input_Username""), ""standard_user"")",Chrome 139.0.7258.67,,,14-08-2025 23:17:32,14-08-2025 23:17:33,1.704s,PASSED
+"setEncryptedText(findTestObject(""Object Repository/Page_Login/input_Password""), ""qcu24s4901FyWDTwXGr6XA=="")",Chrome 139.0.7258.67,,,14-08-2025 23:17:33,14-08-2025 23:17:34,0.272s,PASSED
+"click(findTestObject(""Object Repository/Page_Login/button_Login""))",Chrome 139.0.7258.67,,,14-08-2025 23:17:34,14-08-2025 23:17:34,0.323s,PASSED
+closeBrowser(),Chrome 139.0.7258.67,,,14-08-2025 23:17:34,14-08-2025 23:17:34,0.297s,PASSED
+,,,,,,,
+Test Cases/StudioTestCase/TC10_verifyEndToEndProductOrder,Chrome 139.0.7258.67,,GenAI,14-08-2025 23:17:39,14-08-2025 23:17:40,1.525s,FAILED
+"openBrowser(""https://www.sacuedemo.com/"")",Chrome 139.0.7258.67,,,14-08-2025 23:17:39,14-08-2025 23:17:40,1.516s,FAILED
+,,,,,,,
+Test Cases/StudioTestCase/TC_05_VerifyCheckoutOverview,Chrome 139.0.7258.67,,GenAI,14-08-2025 23:17:41,14-08-2025 23:17:41,0.077s,FAILED
+"verifyElementVisible(findTestObject(""Object Repository/Checkout/Overview/Product_Quantity""))",Chrome 139.0.7258.67,,,14-08-2025 23:17:41,14-08-2025 23:17:41,0.070s,FAILED

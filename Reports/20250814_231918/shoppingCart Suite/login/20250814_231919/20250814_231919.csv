@@ -1,0 +1,13 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+login,Chrome 139.0.7258.67,,,14-08-2025 23:19:21,14-08-2025 23:19:27,6.015s,PASSED
+,,,,,,,
+Test Cases/TC01_Login_Valid,Chrome 139.0.7258.67,,,14-08-2025 23:19:21,14-08-2025 23:19:21,0.164s,PASSED
+return null,Chrome 139.0.7258.67,,,14-08-2025 23:19:21,14-08-2025 23:19:21,0.001s,PASSED
+,,,,,,,
+Test Cases/StudioTestCase/TC01_Login,Chrome 139.0.7258.67,,GenAI,14-08-2025 23:19:21,14-08-2025 23:19:27,5.611s,PASSED
+"openBrowser(""https://www.saucedemo.com/"")",Chrome 139.0.7258.67,,,14-08-2025 23:19:21,14-08-2025 23:19:24,2.876s,PASSED
+maximizeWindow(),Chrome 139.0.7258.67,,,14-08-2025 23:19:24,14-08-2025 23:19:24,0.384s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login/input_Username""), ""standard_user"")",Chrome 139.0.7258.67,,,14-08-2025 23:19:24,14-08-2025 23:19:26,1.534s,PASSED
+"setEncryptedText(findTestObject(""Object Repository/Page_Login/input_Password""), ""qcu24s4901FyWDTwXGr6XA=="")",Chrome 139.0.7258.67,,,14-08-2025 23:19:26,14-08-2025 23:19:26,0.278s,PASSED
+"click(findTestObject(""Object Repository/Page_Login/button_Login""))",Chrome 139.0.7258.67,,,14-08-2025 23:19:26,14-08-2025 23:19:27,0.297s,PASSED
+closeBrowser(),Chrome 139.0.7258.67,,,14-08-2025 23:19:27,14-08-2025 23:19:27,0.210s,PASSED

@@ -1,0 +1,34 @@
+Warning: NLS unused message: QTEST in: com.kms.katalon.constants.globalMessages
+Warning: NLS missing message: QTEST_NAME in: com.kms.katalon.constants.globalMessages
+2025-08-14 23:19:21.235 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/shoppingCart Suite/login
+2025-08-14 23:19:21.287 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Fahiezah
+2025-08-14 23:19:21.288 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = KatalonCertificateProgram
+2025-08-14 23:19:21.288 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = hthuzar - macbookpro
+2025-08-14 23:19:21.288 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Mac OS X 64bit
+2025-08-14 23:19:21.289 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.133
+2025-08-14 23:19:21.289 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.2.4.0
+2025-08-14 23:19:21.503 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-14 23:19:21.503 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TC01_Login_Valid
+2025-08-14 23:19:21.664 DEBUG testcase.TC01_Login_Valid                - 1: return null
+2025-08-14 23:19:21.667 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TC01_Login_Valid
+2025-08-14 23:19:21.670 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-14 23:19:21.670 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/StudioTestCase/TC01_Login
+2025-08-14 23:19:21.699 DEBUG testcase.TC01_Login                      - 1: openBrowser("https://www.saucedemo.com/")
+2025-08-14 23:19:21.774 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-08-14 23:19:21.795 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 14, 2025 11:19:23 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 135; Please update to a Selenium version that supports CDP version 139
+2025-08-14 23:19:24.065 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 681fdcdb2ae75b41a95a0e03a4fb9a26
+2025-08-14 23:19:24.065 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 139.0.7258.67
+2025-08-14 23:19:24.066 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2025-08-14 23:19:24.066 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-14 23:19:24.069 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-14 23:19:24.575 DEBUG testcase.TC01_Login                      - 2: maximizeWindow()
+2025-08-14 23:19:24.959 DEBUG testcase.TC01_Login                      - 3: setText(findTestObject("Object Repository/Page_Login/input_Username"), "standard_user")
+2025-08-14 23:19:26.494 DEBUG testcase.TC01_Login                      - 4: setEncryptedText(findTestObject("Object Repository/Page_Login/input_Password"), "qcu24s4901FyWDTwXGr6XA==")
+2025-08-14 23:19:26.772 DEBUG testcase.TC01_Login                      - 5: click(findTestObject("Object Repository/Page_Login/button_Login"))
+2025-08-14 23:19:27.070 DEBUG testcase.TC01_Login                      - 6: closeBrowser()
+2025-08-14 23:19:27.281 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/StudioTestCase/TC01_Login
+2025-08-14 23:19:27.295 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2025-08-14 23:19:27.295 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/shoppingCart Suite/login
+2025-08-14 23:19:27.295 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

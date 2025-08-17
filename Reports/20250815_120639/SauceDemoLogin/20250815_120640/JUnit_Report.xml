@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="SauceDemoLogin" time="5.469" tests="2" failures="0" errors="0">
+   <testsuite name="SauceDemoLogin" tests="2" failures="0" errors="0" time="5.469" skipped="0" timestamp="2025-08-15T04:06:42.279Z" hostname="hthuzar - macbookpro" id="Test Suites/SauceDemoLogin">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="/Users/hthuzar/Documents/2025-March/katalonCertificateProject/KatalonCertificateProgram/Reports/20250815_120639/SauceDemoLogin/20250815_120640"/>
+         <property name="logFiles" value="/Users/hthuzar/Documents/2025-March/katalonCertificateProject/KatalonCertificateProgram/Reports/20250815_120639/SauceDemoLogin/20250815_120640/execution0.log, /Users/hthuzar/Documents/2025-March/katalonCertificateProject/KatalonCertificateProgram/Reports/20250815_120639/SauceDemoLogin/20250815_120640/console0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="hthuzar - macbookpro"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="katalonVersion" value="10.2.4.0"/>
+         <property name="browser" value="Chrome 139.0.7258.128"/>
+         <property name="userFullName" value="Fahiezah"/>
+         <property name="hostAddress" value="192.168.1.133"/>
+         <property name="sessionId" value="0ca4bd37511e0c50c585255826e5b0cb"/>
+         <property name="projectName" value="KatalonCertificateProgram"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Mac OS X"/>
+      </properties>
+      <testcase name="Test Cases/TC01_Login_Valid" time="0.159" classname="Test Cases/TC01_Login_Valid" status="PASSED">
+         <system-out><![CDATA[15-08-2025T12:06:42 - [TEST_CASE][PASSED] - Test Cases/TC01_Login_Valid: Test Cases/TC01_Login_Valid
+
+15-08-2025T12:06:42 - [TEST_STEP][PASSED] - return null: null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC01_OpenGoogle" time="5.128" classname="Test Cases/TC01_OpenGoogle" status="PASSED">
+         <system-out><![CDATA[15-08-2025T12:06:42 - [TEST_CASE][PASSED] - Test Cases/TC01_OpenGoogle: Test Cases/TC01_OpenGoogle
+
+15-08-2025T12:06:42 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+15-08-2025T12:06:42 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+15-08-2025T12:06:42 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+15-08-2025T12:06:45 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+15-08-2025T12:06:45 - [TEST_STEP][PASSED] - navigateToUrl("https://google.com"): Navigate to 'https://google.com' successfully
+
+15-08-2025T12:06:45 - [MESSAGE][PASSED] - Navigate to 'https://google.com' successfully
+
+15-08-2025T12:06:45 - [TEST_STEP][PASSED] - delay(2): Delayed 2 second(s)
+
+15-08-2025T12:06:47 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+15-08-2025T12:06:47 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+15-08-2025T12:06:47 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[15-08-2025T12:06:42 - [TEST_SUITE][PASSED] - SauceDemoLogin: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

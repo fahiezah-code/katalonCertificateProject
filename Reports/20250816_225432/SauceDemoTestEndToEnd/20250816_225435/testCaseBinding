@@ -1,0 +1,5 @@
+{"testCaseName":"Test Cases/sacueDemo/Cart/TC_03_AddItemtoCart","testCaseId":"Test Cases/sacueDemo/Cart/TC_03_AddItemtoCart","iterationVariableName":""}
+{"testCaseName":"Test Cases/sacueDemo/Cart/TC_04_RemoveItemFromCart","testCaseId":"Test Cases/sacueDemo/Cart/TC_04_RemoveItemFromCart","iterationVariableName":""}
+{"testCaseName":"Test Cases/sacueDemo/CheckOut/TC05_CompletePurchase","testCaseId":"Test Cases/sacueDemo/CheckOut/TC05_CompletePurchase","iterationVariableName":""}
+{"testCaseName":"Test Cases/sacueDemo/Login/TC_01_valid_login","testCaseId":"Test Cases/sacueDemo/Login/TC_01_valid_login","iterationVariableName":""}
+{"testCaseName":"Test Cases/sacueDemo/Login/TC_02_invalid_login","testCaseId":"Test Cases/sacueDemo/Login/TC_02_invalid_login","iterationVariableName":""}

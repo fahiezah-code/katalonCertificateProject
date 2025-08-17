@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="login" time="6.001" tests="2" failures="0" errors="0">
+   <testsuite name="login" tests="2" failures="0" errors="0" time="6.001" skipped="0" timestamp="2025-08-14T15:19:21.280Z" hostname="hthuzar - macbookpro" id="Test Suites/shoppingCart Suite/login">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="/Users/hthuzar/Documents/2025-March/katalonCertificateProject/KatalonCertificateProgram/Reports/20250814_231918/shoppingCart Suite/login/20250814_231919"/>
+         <property name="logFiles" value="/Users/hthuzar/Documents/2025-March/katalonCertificateProject/KatalonCertificateProgram/Reports/20250814_231918/shoppingCart Suite/login/20250814_231919/execution0.log, /Users/hthuzar/Documents/2025-March/katalonCertificateProject/KatalonCertificateProgram/Reports/20250814_231918/shoppingCart Suite/login/20250814_231919/console0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="hthuzar - macbookpro"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="katalonVersion" value="10.2.4.0"/>
+         <property name="browser" value="Chrome 139.0.7258.67"/>
+         <property name="userFullName" value="Fahiezah"/>
+         <property name="hostAddress" value="192.168.1.133"/>
+         <property name="sessionId" value="681fdcdb2ae75b41a95a0e03a4fb9a26"/>
+         <property name="projectName" value="KatalonCertificateProgram"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Mac OS X"/>
+      </properties>
+      <testcase name="Test Cases/TC01_Login_Valid" time="0.164" classname="Test Cases/TC01_Login_Valid" status="PASSED">
+         <system-out><![CDATA[14-08-2025T23:19:21 - [TEST_CASE][PASSED] - Test Cases/TC01_Login_Valid: Test Cases/TC01_Login_Valid
+
+14-08-2025T23:19:21 - [TEST_STEP][PASSED] - return null: null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/StudioTestCase/TC01_Login" time="5.611" classname="Test Cases/StudioTestCase/TC01_Login" status="PASSED">
+         <system-out><![CDATA[14-08-2025T23:19:21 - [TEST_CASE][PASSED] - Test Cases/StudioTestCase/TC01_Login: Test Cases/StudioTestCase/TC01_Login
+
+14-08-2025T23:19:21 - [TEST_STEP][PASSED] - openBrowser("https://www.saucedemo.com/"): Browser is opened with url: 'https://www.saucedemo.com/'
+
+14-08-2025T23:19:21 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+14-08-2025T23:19:21 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+14-08-2025T23:19:24 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+14-08-2025T23:19:24 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+14-08-2025T23:19:24 - [MESSAGE][PASSED] - Current window maximized
+
+14-08-2025T23:19:24 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Username"), "standard_user"): Text 'standard_user' is set on object 'Object Repository/Page_Login/input_Username'
+
+14-08-2025T23:19:26 - [MESSAGE][PASSED] - Text 'standard_user' is set on object 'Object Repository/Page_Login/input_Username'
+
+14-08-2025T23:19:26 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/Page_Login/input_Password"), "qcu24s4901FyWDTwXGr6XA=="): Text ****** has been set on object 'Object Repository/Page_Login/input_Password'
+
+14-08-2025T23:19:26 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Login/input_Password'
+
+14-08-2025T23:19:26 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/button_Login")): Object: 'Object Repository/Page_Login/button_Login' is clicked on
+
+14-08-2025T23:19:27 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/button_Login' is clicked on
+
+14-08-2025T23:19:27 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+14-08-2025T23:19:27 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[14-08-2025T23:19:21 - [TEST_SUITE][PASSED] - login: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

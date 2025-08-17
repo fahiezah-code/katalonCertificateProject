@@ -1,0 +1,9 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+checkout page,Chrome 139.0.7258.67,,,14-08-2025 23:18:06,14-08-2025 23:18:20,13.733s,FAILED
+,,,,,,,
+Test Cases/StudioTestCase/TC04_verifyCheckOutPage,Chrome 139.0.7258.67,,GenAI,14-08-2025 23:18:12,14-08-2025 23:18:14,1.499s,FAILED
+"openBrowser("""")",Chrome 139.0.7258.67,,,14-08-2025 23:18:12,14-08-2025 23:18:13,1.269s,PASSED
+"navigateToUrl(""https://www.sacuedemo.com/"")",Chrome 139.0.7258.67,,,14-08-2025 23:18:13,14-08-2025 23:18:14,0.221s,FAILED
+,,,,,,,
+Test Cases/StudioTestCase/TC03_NavigateToCheckOutPage,Chrome 139.0.7258.67,,GenAI,14-08-2025 23:18:18,14-08-2025 23:18:20,1.482s,FAILED
+"openBrowser(""https://www.sacuedemo.com/"")",Chrome 139.0.7258.67,,,14-08-2025 23:18:18,14-08-2025 23:18:20,1.475s,FAILED

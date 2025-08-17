@@ -1,0 +1,14 @@
+{
+  "id": "Test Suites/SauceDemoTestSuiteCollection",
+  "name": "SauceDemoTestSuiteCollection",
+  "reportFolder": "/Users/hthuzar/Documents/2025-March/katalonCertificateProject/KatalonCertificateProgram/Reports/20250816_225432/SauceDemoTestSuiteCollection/20250816_225432",
+  "startTime": 1755356076174,
+  "endTime": 1755356076197,
+  "totalPassedTestCases": "0",
+  "totalErrorTestCases": "0",
+  "totalFailedTestCases": "0",
+  "totalTestCases": "0",
+  "totalIncompleteTestCases": "0",
+  "totalSkippedTestCases": "0",
+  "description": ""
+}

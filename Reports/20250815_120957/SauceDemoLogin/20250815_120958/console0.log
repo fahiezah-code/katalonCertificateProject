@@ -1,0 +1,32 @@
+Warning: NLS unused message: QTEST in: com.kms.katalon.constants.globalMessages
+Warning: NLS missing message: QTEST_NAME in: com.kms.katalon.constants.globalMessages
+2025-08-15 12:10:03.059 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/SauceDemoLogin
+2025-08-15 12:10:03.113 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Fahiezah
+2025-08-15 12:10:03.113 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = KatalonCertificateProgram
+2025-08-15 12:10:03.114 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = hthuzar - macbookpro
+2025-08-15 12:10:03.114 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Mac OS X 64bit
+2025-08-15 12:10:03.114 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 192.168.1.133
+2025-08-15 12:10:03.115 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.2.4.0
+2025-08-15 12:10:03.285 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-15 12:10:03.286 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TC01_Login_Valid
+2025-08-15 12:10:03.427 DEBUG testcase.TC01_Login_Valid                - 1: return null
+2025-08-15 12:10:03.429 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TC01_Login_Valid
+2025-08-15 12:10:03.433 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-08-15 12:10:03.433 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/TC01_OpenGoogle
+2025-08-15 12:10:03.452 DEBUG testcase.TC01_OpenGoogle                 - 1: openBrowser("")
+2025-08-15 12:10:03.535 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-08-15 12:10:03.556 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Aug 15, 2025 12:10:04 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 135; Please update to a Selenium version that supports CDP version 139
+2025-08-15 12:10:05.323 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = e005c8b8728b0b1b6709b8f371e2a00d
+2025-08-15 12:10:05.323 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 139.0.7258.128
+2025-08-15 12:10:05.323 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Mac OS X
+2025-08-15 12:10:05.323 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-08-15 12:10:05.327 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-08-15 12:10:05.342 DEBUG testcase.TC01_OpenGoogle                 - 2: navigateToUrl("https://google.com")
+2025-08-15 12:10:05.858 DEBUG testcase.TC01_OpenGoogle                 - 3: delay(2)
+2025-08-15 12:10:07.885 DEBUG testcase.TC01_OpenGoogle                 - 4: closeBrowser()
+2025-08-15 12:10:08.110 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/TC01_OpenGoogle
+2025-08-15 12:10:08.125 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2025-08-15 12:10:08.125 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/SauceDemoLogin
+2025-08-15 12:10:08.125 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

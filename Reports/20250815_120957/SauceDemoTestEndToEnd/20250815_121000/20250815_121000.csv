@@ -1,0 +1,48 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+SauceDemoTestEndToEnd,Chrome 139.0.7258.128,,,15-08-2025 12:10:09,15-08-2025 12:11:32,1m - 22.524s,PASSED
+,,,,,,,
+Test Cases/sacueDemo/Cart/TC_03_AddItemtoCart,Chrome 139.0.7258.128,,,15-08-2025 12:10:10,15-08-2025 12:10:23,13.030s,PASSED
+lk = new sauce.LoginKeywords(),Chrome 139.0.7258.128,,,15-08-2025 12:10:10,15-08-2025 12:10:10,0.004s,PASSED
+ck = new sauce.CartKeywords(),Chrome 139.0.7258.128,,,15-08-2025 12:10:10,15-08-2025 12:10:10,0.003s,PASSED
+lk.openLoginPage(),Chrome 139.0.7258.128,,,15-08-2025 12:10:10,15-08-2025 12:10:14,3.968s,PASSED
+"lk.login(""standard_user"", ""secret_sauce"")",Chrome 139.0.7258.128,,,15-08-2025 12:10:14,15-08-2025 12:10:15,1.389s,PASSED
+lk.assertLoginSuccess(),Chrome 139.0.7258.128,,,15-08-2025 12:10:15,15-08-2025 12:10:15,0.025s,PASSED
+ck.addFirstItemToCart(),Chrome 139.0.7258.128,,,15-08-2025 12:10:15,15-08-2025 12:10:22,6.531s,PASSED
+ck.goToCart(),Chrome 139.0.7258.128,,,15-08-2025 12:10:22,15-08-2025 12:10:22,0.728s,PASSED
+lk.logoutIfLoggedIn(),Chrome 139.0.7258.128,,,15-08-2025 12:10:22,15-08-2025 12:10:23,0.222s,PASSED
+,,,,,,,
+Test Cases/sacueDemo/Cart/TC_04_RemoveItemFromCart,Chrome 139.0.7258.128,,,15-08-2025 12:10:23,15-08-2025 12:10:35,12.298s,PASSED
+lk = new sauce.LoginKeywords(),Chrome 139.0.7258.128,,,15-08-2025 12:10:23,15-08-2025 12:10:23,0.001s,PASSED
+ck = new sauce.CartKeywords(),Chrome 139.0.7258.128,,,15-08-2025 12:10:23,15-08-2025 12:10:23,0.001s,PASSED
+lk.openLoginPage(),Chrome 139.0.7258.128,,,15-08-2025 12:10:23,15-08-2025 12:10:26,3.423s,PASSED
+"lk.login(""standard_user"", ""secret_sauce"")",Chrome 139.0.7258.128,,,15-08-2025 12:10:26,15-08-2025 12:10:27,1.374s,PASSED
+lk.assertLoginSuccess(),Chrome 139.0.7258.128,,,15-08-2025 12:10:27,15-08-2025 12:10:27,0.008s,PASSED
+ck.addFirstItemToCart(),Chrome 139.0.7258.128,,,15-08-2025 12:10:27,15-08-2025 12:10:34,6.532s,PASSED
+ck.removeFirstItemFromCart(),Chrome 139.0.7258.128,,,15-08-2025 12:10:34,15-08-2025 12:10:35,0.735s,PASSED
+lk.logoutIfLoggedIn(),Chrome 139.0.7258.128,,,15-08-2025 12:10:35,15-08-2025 12:10:35,0.203s,PASSED
+,,,,,,,
+Test Cases/sacueDemo/CheckOut/TC05_CompletePurchase,Chrome 139.0.7258.128,,,15-08-2025 12:10:35,15-08-2025 12:10:52,17.589s,PASSED
+lk = new sauce.LoginKeywords(),Chrome 139.0.7258.128,,,15-08-2025 12:10:35,15-08-2025 12:10:35,0.001s,PASSED
+ck = new sauce.CartKeywords(),Chrome 139.0.7258.128,,,15-08-2025 12:10:35,15-08-2025 12:10:35,0.001s,PASSED
+checkout = new sauce.CheckoutKeywords(),Chrome 139.0.7258.128,,,15-08-2025 12:10:35,15-08-2025 12:10:35,0.003s,PASSED
+lk.openLoginPage(),Chrome 139.0.7258.128,,,15-08-2025 12:10:35,15-08-2025 12:10:38,3.446s,PASSED
+"lk.login(""standard_user"", ""secret_sauce"")",Chrome 139.0.7258.128,,,15-08-2025 12:10:38,15-08-2025 12:10:40,1.389s,PASSED
+lk.assertLoginSuccess(),Chrome 139.0.7258.128,,,15-08-2025 12:10:40,15-08-2025 12:10:40,0.011s,PASSED
+ck.addFirstItemToCart(),Chrome 139.0.7258.128,,,15-08-2025 12:10:40,15-08-2025 12:10:46,6.531s,PASSED
+ck.goToCart(),Chrome 139.0.7258.128,,,15-08-2025 12:10:46,15-08-2025 12:10:47,0.688s,PASSED
+"checkout.completeCheckout(""standar"", ""user"", ""2342525"")",Chrome 139.0.7258.128,,,15-08-2025 12:10:47,15-08-2025 12:10:52,5.288s,PASSED
+lk.logoutIfLoggedIn(),Chrome 139.0.7258.128,,,15-08-2025 12:10:52,15-08-2025 12:10:52,0.205s,PASSED
+,,,,,,,
+Test Cases/sacueDemo/Login/TC_01_valid_login,Chrome 139.0.7258.128,,,15-08-2025 12:10:52,15-08-2025 12:10:57,4.916s,PASSED
+lk = new sauce.LoginKeywords(),Chrome 139.0.7258.128,,,15-08-2025 12:10:52,15-08-2025 12:10:52,0.001s,PASSED
+lk.openLoginPage(),Chrome 139.0.7258.128,,,15-08-2025 12:10:52,15-08-2025 12:10:56,3.315s,PASSED
+"lk.login(""standard_user"", ""secret_sauce"")",Chrome 139.0.7258.128,,,15-08-2025 12:10:56,15-08-2025 12:10:57,1.373s,PASSED
+lk.assertLoginSuccess(),Chrome 139.0.7258.128,,,15-08-2025 12:10:57,15-08-2025 12:10:57,0.014s,PASSED
+lk.logoutIfLoggedIn(),Chrome 139.0.7258.128,,,15-08-2025 12:10:57,15-08-2025 12:10:57,0.197s,PASSED
+,,,,,,,
+Test Cases/sacueDemo/Login/TC_02_invalid_login,Chrome 139.0.7258.128,,,15-08-2025 12:10:57,15-08-2025 12:11:32,34.476s,PASSED
+lk = new sauce.LoginKeywords(),Chrome 139.0.7258.128,,,15-08-2025 12:10:57,15-08-2025 12:10:57,0.001s,PASSED
+lk.openLoginPage(),Chrome 139.0.7258.128,,,15-08-2025 12:10:57,15-08-2025 12:11:00,2.885s,PASSED
+"lk.login(""locked_out_user"", ""secret_sauce"")",Chrome 139.0.7258.128,,,15-08-2025 12:11:00,15-08-2025 12:11:02,1.374s,PASSED
+lk.assertLoginFailure(),Chrome 139.0.7258.128,,,15-08-2025 12:11:02,15-08-2025 12:11:32,30.025s,PASSED
+lk.logoutIfLoggedIn(),Chrome 139.0.7258.128,,,15-08-2025 12:11:32,15-08-2025 12:11:32,0.177s,PASSED
